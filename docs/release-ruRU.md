@@ -4,5 +4,5 @@
 
 ### Important
 
-- Чтобы опробовать этот плагин в WoW Forever, установите вместе с ним **NEXT! 2.0** и **NEXT! Connect**.
+- Вместе с этим плагином установите **NEXT! 2.0** и **NEXT! Connect**. (WoW Forever, Classic Era, TBC Anniversary, Mists Classic, Retail)
 - Открывайте список целей через макрос Next! на панелях **Bartender4**.

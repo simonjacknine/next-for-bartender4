@@ -1,6 +1,10 @@
 # Bartender4 launcher bridge
 
-Target client: WoW Forever 1.60.1.71619, interface 16001. The plugin needs a loaded Bartender4 host and the live `LibActionButton-1.0` registry and callback API. Connect checks readiness before probing. No host lookup runs at file load.
+The plugin needs a loaded Bartender4 host and the live `LibActionButton-1.0` registry and callback API. Connect checks readiness before probing. No host lookup runs at file load.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic, Retail. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[Bartender4.toc](https://github.com/Nevcairiel/Bartender4/blob/4.19.3/Bartender4.toc) lists all five interfaces. Check LibActionButton callbacks and layout changes before and after combat.
 
 ## Verified upstream sources
 

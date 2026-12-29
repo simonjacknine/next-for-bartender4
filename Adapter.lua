@@ -26,10 +26,12 @@ local function method(obj, key)
     if type(f) == "function" then return f end
 end
 
+local supported = {[16001]=true, [11509]=true, [20506]=true, [50504]=true, [120107]=true}
+
 local function hostReady()
     if type(GetBuildInfo) ~= "function" then return false end
     local interface = select(4, GetBuildInfo())
-    if not readable(interface) or interface ~= 16001 then return false end
+    if not readable(interface) or not supported[interface] then return false end
     local host = _G.Bartender4
     if not readable(host) then return false end
     if host ~= nil then

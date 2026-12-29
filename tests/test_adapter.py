@@ -126,7 +126,8 @@ def test_lazy_availability_requires_host_and_live_lab_api(run):
         host.IsEnabled=nil
         lab=nil; assert(A.IsAvailable({})==false)
         lab={GetAllButtons=noop}; assert(A.IsAvailable({})==false)
-        lab=lib; interface=120107; assert(A.IsAvailable({})==false)
+        lab=lib; interface=120106; assert(A.IsAvailable({})==false)
+        interface=120107; assert(A.IsAvailable({})==true)
         interface=16001; assert(A.IsAvailable({})==true and scans==0 and installs==0)
         LibStub.GetLibrary=error; assert(A.IsAvailable({})==false)
     """)
